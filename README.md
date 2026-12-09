@@ -1,4 +1,5 @@
 # Git Practice
+Thanks for sharing!
 
 ## The article
 
